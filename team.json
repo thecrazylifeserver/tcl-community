@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:58:05.033294+00:00",
+  "updated": "2026-12-04T20:54:23.787121+00:00",
   "ranks": [
     {
       "name": "Projektleiter",
@@ -66,18 +66,5 @@
     }
   ],
   "team": [],
-  "helpers": [
-    {
-      "name": "Basti3392",
-      "avatar": "https://cdn.discordapp.com/avatars/640184174015414272/415ce37ff47f303e36be7cdcb50d7cde.png?size=128"
-    },
-    {
-      "name": "ℋ𝒶𝓁𝓁𝓎𝓌ℯ𝓁𝓁",
-      "avatar": "https://cdn.discordapp.com/avatars/143728329499869184/4aa859d042ce9fec05a85979952ea356.png?size=128"
-    },
-    {
-      "name": "𝕭𝖑𝖆𝖉𝖊𝕿𝖔𝖇𝖎",
-      "avatar": "https://cdn.discordapp.com/avatars/295577108644626432/14a1ef0616bad6bddaac106dc10e9876.png?size=128"
-    }
-  ]
+  "helpers": []
 }
