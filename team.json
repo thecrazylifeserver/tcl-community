@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:52:24.771053+00:00",
+  "updated": "2026-12-18T22:02:55.234796+00:00",
   "ranks": [
     {
       "name": "Projektleiter",
@@ -22,7 +22,12 @@
     {
       "name": "Developer",
       "icon": "💻",
-      "members": []
+      "members": [
+        {
+          "name": "[TCL] get_lucky",
+          "avatar": "https://cdn.discordapp.com/avatars/324599458237251614/46be6cc53cee5b682ef1b70f2c647268.png?size=128"
+        }
+      ]
     },
     {
       "name": "Senior Admin",
@@ -42,12 +47,7 @@
     {
       "name": "Junior Admin",
       "icon": "🔰",
-      "members": [
-        {
-          "name": "[TCL] get_lucky",
-          "avatar": "https://cdn.discordapp.com/avatars/324599458237251614/46be6cc53cee5b682ef1b70f2c647268.png?size=128"
-        }
-      ]
+      "members": []
     },
     {
       "name": "Community Manager",
